@@ -56,7 +56,7 @@ export default function RootLayout({ children }) {
         <Reveal />
         <a href="#contenu" className="skip-link">Aller au contenu</a>
         <HideOnApp><PromoBar /></HideOnApp>
-        <Header overHero />
+        <HideOnApp><Header overHero /></HideOnApp>
         <main id="contenu">{children}</main>
         <HideOnApp><Footer /></HideOnApp>
       </body>

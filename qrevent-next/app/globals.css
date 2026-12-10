@@ -537,11 +537,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* ---------- Application web intégrée (/app) ---------- */
-.webapp { position: relative; height: 100dvh; padding-top: var(--header-h); background: var(--mist); }
+.webapp { position: fixed; inset: 0; background: var(--mist); }
 .webapp__frame { display: block; width: 100%; height: 100%; border: 0; background: #fff; opacity: 0; transition: opacity 0.4s ease; }
 .webapp__frame.is-loaded { opacity: 1; }
 .webapp__loading {
-  position: absolute; inset: var(--header-h) 0 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 16px; color: var(--muted); font-weight: 500; text-align: center; padding: 24px;
 }
 .webapp__slow { max-width: 34ch; font-size: 0.92rem; font-weight: 400; animation: fade-up 0.5s ease both; }

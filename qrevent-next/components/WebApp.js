@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-// Affiche l'application web QR-Event à l'intérieur du site, sous l'en-tête.
+// Affiche l'application web QR-Event en plein écran sur sa propre page (/app), sans l'en-tête du site.
 export default function WebApp({ src }) {
   const [loaded, setLoaded] = useState(false);
   const [slow, setSlow] = useState(false);
